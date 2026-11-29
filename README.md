@@ -4,11 +4,21 @@
 
 # vite-react-tailwind-template
 
-[![build](https://github.com/remarkablemark/vite-react-tailwind-template/actions/workflows/build.yml/badge.svg)](https://github.com/remarkablemark/vite-react-tailwind-template/actions/workflows/build.yml)
-[![test](https://github.com/remarkablemark/vite-react-tailwind-template/actions/workflows/test.yml/badge.svg)](https://github.com/remarkablemark/vite-react-tailwind-template/actions/workflows/test.yml)
-[![codecov](https://codecov.io/gh/remarkablemark/vite-react-tailwind-template/graph/badge.svg?token=DEr2eVeqdz)](https://codecov.io/gh/remarkablemark/vite-react-tailwind-template)
+[![build](https://github.com/remarkablegames/vite-react-tailwind-template/actions/workflows/build.yml/badge.svg)](https://github.com/remarkablegames/vite-react-tailwind-template/actions/workflows/build.yml)
+[![test](https://github.com/remarkablegames/vite-react-tailwind-template/actions/workflows/test.yml/badge.svg)](https://github.com/remarkablegames/vite-react-tailwind-template/actions/workflows/test.yml)
+[![codecov](https://codecov.io/gh/remarkablegames/vite-react-tailwind-template/graph/badge.svg?token=DEr2eVeqdz)](https://codecov.io/gh/remarkablegames/vite-react-tailwind-template)
 
 ⚡ Vite React Tailwind Template
+
+Play in your browser:
+
+- [remarkablegames](https://remarkablegames.org/vite-react-tailwind-template/)
+
+Or download for desktop:
+
+- [Windows](https://github.com/remarkablegames/vite-react-tailwind-template/releases/latest/download/windows.zip)
+- [macOS](https://github.com/remarkablegames/vite-react-tailwind-template/releases/latest/download/macos.zip)
+- [Linux](https://github.com/remarkablegames/vite-react-tailwind-template/releases/latest/download/linux.zip)
 
 ## Prerequisites
 
@@ -23,7 +33,7 @@ brew install nvm
 Clone the repository:
 
 ```sh
-git clone https://github.com/remarkablemark/vite-react-tailwind-template.git
+git clone https://github.com/remarkablegames/vite-react-tailwind-template.git
 cd vite-react-tailwind-template
 ```
 
@@ -39,7 +49,7 @@ In the project directory, you can run:
 
 ### `npm start`
 
-Runs the app in development mode.
+Runs the game in development mode.
 
 Open [http://127.0.0.1:5173](http://127.0.0.1:5173) to view it in the browser.
 
@@ -49,13 +59,13 @@ You will also see any errors in the console.
 
 ### `npm run build`
 
-Builds the app for production to the `dist` folder.
+Builds the game for production to the `dist` folder.
 
 It correctly bundles in production mode and optimizes the build for the best performance.
 
 The build is minified and the filenames include the hashes.
 
-Your app is ready to be deployed!
+Your game is ready to be deployed!
 
 ### `npm run lint`
 
